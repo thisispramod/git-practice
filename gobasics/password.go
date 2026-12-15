@@ -17,7 +17,7 @@ func isValidPassword(pw string)(bool, error){
 			return false, errors.New("password must not contain whitespaces")
 		}
 		if unicode.IsUpper(r){
-			hasUpper = true
+			hasUpper = false
 		}
 		if unicode.IsDigit(r){
 			hasDigit = true
