@@ -1,0 +1,9 @@
+[
+ {
+  "id": 1,
+  "description": "Coffee",
+  "category": "food",
+  "amount": 120,
+  "created_at": "2026-12-15T12:58:53.895030874Z"
+ }
+]
